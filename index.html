@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITS RAVAN | Official</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    
+    fbq('init', '26177784571871259'); 
+    fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" 
+             src="https://www.facebook.com/tr?id=26177784571871259&ev=PageView&noscript=1"/>
+    </noscript>
+    <style>
+        :root {
+            --neon-red: #ff0000;
+            --neon-purple: #9d00ff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #000;
+            background-image: radial-gradient(circle at center, #1a0000 0%, #000 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+            overflow: hidden;
+        }
+
+        .card {
+            background: rgba(10, 10, 10, 0.95);
+            width: 85%;
+            max-width: 400px;
+            border-radius: 35px;
+            padding: 50px 25px;
+            text-align: center;
+            border: 1px solid #330000;
+            box-shadow: 0 0 50px rgba(255, 0, 0, 0.2);
+            position: relative;
+        }
+
+        /* Animated Name Styling */
+        .ravan-name {
+            font-weight: 900;
+            font-size: 36px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #fff;
+            animation: glowPulse 2s infinite ease-in-out;
+            display: inline-block;
+        }
+
+        @keyframes glowPulse {
+            0% { text-shadow: 0 0 5px #fff, 0 0 10px var(--neon-red); transform: scale(1); }
+            50% { text-shadow: 0 0 20px var(--neon-red), 0 0 30px var(--neon-purple); transform: scale(1.05); }
+            100% { text-shadow: 0 0 5px #fff, 0 0 10px var(--neon-red); transform: scale(1); }
+        }
+
+        .profile-border {
+            width: 160px;
+            height: 160px;
+            margin: 0 auto 25px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(45deg, var(--neon-red), var(--neon-purple));
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #000;
+            display: block;
+        }
+
+        .sub-text {
+            color: #ff4d4d;
+            font-size: 14px;
+            font-weight: 700;
+            margin: 15px 0 35px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            opacity: 0.8;
+        }
+
+        .cta-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(90deg, #ff0000 0%, #9d00ff 100%);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 22px;
+            padding: 20px 0;
+            border-radius: 50px;
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.4);
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+
+        .cta-button:active { transform: scale(0.95); }
+
+        .tg-icon {
+            width: 26px;
+            height: 26px;
+            margin-left: 12px;
+            fill: #fff;
+        }
+
+        .footer-info {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #555;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .ads-by-aj {
+            margin-top: 40px;
+            color: #333;
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="profile-border">
+            <img src="https://i.ibb.co/Y42Dkq25/image.jpg" alt="RAVAN" class="profile-img">
+        </div>
+        
+        <h1 class="ravan-name">ITS RAVAN</h1>
+        
+        <p class="sub-text">Join the Empire</p>
+
+        <button onclick="handleJoin()" class="cta-button">
+            🚀 CLICK HERE 
+            <svg class="tg-icon" viewBox="0 0 24 24"><path d="M12,2L2,21L12,17L22,21L12,2Z"/></svg>
+        </button>
+
+        <div class="footer-info">
+            FREE ACCESS | NO SPAM | INSTANT UPDATES
+        </div>
+    </div>
+
+    <a href="https://t.me/AJS079" target="_blank" class="ads-by-aj">ADS BY AJ</a>
+
+    <script>
+    function handleJoin() {
+        // Pixel Tracking: Subscribe Event
+        if(typeof fbq !== 'undefined') {
+            fbq('track', 'Subscribe');
+            console.log('Pixel: Subscribe Event Sent');
+        }
+
+        // Updated Redirect Link
+        setTimeout(function() {
+            window.location.href = "https://t.me/+etoOojGmxh03NGI1";
+        }, 400);
+    }
+    </script>
+
+</body>
+</html>
